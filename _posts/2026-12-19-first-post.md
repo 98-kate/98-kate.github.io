@@ -1,5 +1,5 @@
 ---
-layout: test
+layout: default
 title: "x"
 date: 2026-12-19
 ---
