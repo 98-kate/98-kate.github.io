@@ -1,5 +1,5 @@
-title: "Test"
-description: "Working on something.."
+title: "dir -1 | cat *"
+description: "Things to yap about.."
 remote_theme: pages-themes/primer@v0.6.0
 plugins:
 - jekyll-remote-theme
