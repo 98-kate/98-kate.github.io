@@ -5,6 +5,4 @@ title: example
 
 # wip
 
-{% for post in site.posts %}
-- [{{ post.title}}]({{ post.url }})
-{% endfor %}
+- [x](/2026/12/19/first-post.html)
