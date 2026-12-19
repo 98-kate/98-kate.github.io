@@ -1,6 +1,6 @@
 ---
 layout: default
-title: example
+title: dir -1 | cat *
 ---
 
 # Links to different posts
