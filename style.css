@@ -1,0 +1,51 @@
+body {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  background-color: #ffffff;
+  color: #000000;
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 0 20px;
+  line-height: 1.4;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2em;
+}
+
+header h1 {
+  font-size: 1.6em;
+  margin-bottom: 0.2em;
+}
+
+.subtitle {
+  margin-top: 0;
+}
+
+h2 {
+  font-weight: normal;
+  font-size: 1.4em;
+  margin-top: 1.5em;
+  margin-bottom: 0.3em;
+}
+
+a {
+  color: #992222;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #000000;
+  margin: 2em auto;
+  width: 80%;
+}
+
+pre, code {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.95em;
+}
