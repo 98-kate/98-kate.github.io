@@ -71,7 +71,7 @@ Programming is communication between man and the machine. A programmer writes in
     error won't be on that exact line- if it's a fatal error (seg-fault, unhandled exception, etc) then that's still enough to figure out where you may have went
     astray in your code. That is the place where your program recognized something's wrong, and forcefully terminated itself. Start there, and work your way UP. <br> <br>
   
-  <li><strong>Document the Program</strong></li>
+
   <p>You should be writing your documentation as you write your program. "Writing good documentation is good writing."
   Think about who will be reading your documentation, what they need to know, and how you can teach that to them.
   Maybe that person is you. It is common for a programmer to neglect implementing proper documentation, come back 
@@ -83,18 +83,15 @@ Programming is communication between man and the machine. A programmer writes in
   <strong>What is self-explanatory code?</strong>
   It means to write code knowing that someone else will have to read it. An example of someone who doesn't follow this
   rule is one who uses bad variable names such as:
-
-  ```c
-  int a = 2;
-  ```
+<pre><code class="language-c">int a = 2;
+</code></pre>
   
   OR
   
-  ```c
-  void b(y, x) {
+<pre><code class="language-c">void b(y, x) {
       ..
   }
-  ```
+</code></pre>
   
   Don't do that. <br>
   
@@ -113,18 +110,18 @@ Programming is communication between man and the machine. A programmer writes in
       
   Good documentation is also <strong>NOT</strong> useless comments such as:
     
-  ```c
+<pre><code class="language-c">
     // variables
     int hour = 3;
     int minute = 43;
-  ```  
+</code></pre>
   
   <p>Everyone who has taken programming I knows these are variables. Do not state the painfully obvious.
   One tip I also like to tell students is view your comments as your notebook. Take notes in your program.
   If you're using a function for the first time, write the syntax and a brief explanation of it.
   Example: </p>
     
-  ```c
+<pre><code class="language-c">
   /** SYNTAX: FILE * fopen(const char * fileName, const char * mode);
     * fileName -> name of the file to open, mode -> string specifying the access type (R/W/A) and format (TXT/BINARY) */
     int main() {
@@ -132,7 +129,6 @@ Programming is communication between man and the machine. A programmer writes in
       if ((fileName = fopen("example.txt", "r")) == NULL) {
         printf("ERROR: Failed to open the file.");
         return 1;
-      }
-   ```
+    } </code></pre>
     
 </ol>
