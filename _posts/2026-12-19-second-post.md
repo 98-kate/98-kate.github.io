@@ -56,10 +56,8 @@ Programming is communication between man and the machine. A programmer writes in
   in the beginning, even if you know there's a better way. This is best if you're new to a language so you can see how input changes throughout each 
   instruction. For every small change you do, save and compile your code to see how said changes impact the output of your program so you can begin 
   to understand how things work. <br> <br>
-
   Once it works, THEN go back and start asking yourself how you can improve the efficiency of your code. 
-  Again, as the engineers say: "Get it working first!" Computer scientists do not always listen to this advice.
-
+  Again, as the engineers say: "Get it working first!" Computer scientists do not always listen to this advice. <br>
   - Referred to as "desk-checking": If you run it and discover several errors- don't panic! Just start from the beginning and mentally trace the logic
     of your code. Follow it step by step, saying everything out loud if it helps. Computers communicate in a literal manner. At the end of the day,
     everything is just 0 and 1/on-off/true-false/etc. Do not overthink it. The computer processes your instructions line-by-line. It cannot make assumptions,
@@ -78,52 +76,50 @@ Programming is communication between man and the machine. A programmer writes in
   1. Write self-explanatory code.
   2. Don't document code except in the places that you cannot make it clear. <br>
 
-#### What is self-explanatory code?
-It means to write code knowing that someone else will have to read it. An example of someone who doesn't follow this
-rule is one who uses bad variable names such as: <br>
-```c
-int a = 2;=
-```
-OR
-```c
-void b(y, x) {
-    ..
-}
-```
-Don't do that. <br>
-
-Self-explanatory code is also choosing a solution that is straightforward, even if you can do
-something else that might be better. You will at times have to choose between readability and efficiency.
-AKA sacrificing small optimizations that obfuscate the code. 
-
-  This documentation can be things like:
-  - Description of the problem the program was written to solve.
-  - Approach used to solve the problem.
-    For more professional settings, these would be a good idea too:
-  - The program's requirements to operate; language used, peculiar compilation information or syntax, where
-    input is.
-  - Any features you weren't able to include as well as known bugs to report. If a feature you implemented
-    doesn't work properly, you should note that.
-
-  Good documentation is also **NOT** useless comments such as:
+  **What is self-explanatory code?**
+  It means to write code knowing that someone else will have to read it. An example of someone who doesn't follow this
+  rule is one who uses bad variable names such as: <br>
   ```c
-  // variables
-  int hour = 3;
-  int minute = 43;
+  int a = 2;=
   ```
-  Everyone who has taken programming I knows these are variables. Do not state the painfully obvious.
-
-  One tip I also like to tell students is view your comments as your notebook. Take notes in your program.
-  If you're using a function for the first time, write the syntax and a brief explanation of it. <br>
-  Example: <br>
+  OR
   ```c
-  /** SYNTAX: FILE * fopen(const char * fileName, const char * mode);
-  fileName -> name of the file to open, mode -> string specifying the access type (R/W/A) and format (TXT/BINARY) **/
-  int main() {
-    FILE * fileName;
-    if ((fileName = fopen("example.txt", "r")) == NULL) {
-      printf("ERROR: Failed to open the file.");
-      return 1;
-    }
+  void b(y, x) {
+      ..
+  }
   ```
+  Don't do that. <br>
+  
+  Self-explanatory code is also choosing a solution that is straightforward, even if you can do
+  something else that might be better. You will at times have to choose between readability and efficiency.
+  AKA sacrificing small optimizations that obfuscate the code. <br>
+    This documentation can be things like:
+    - Description of the problem the program was written to solve.
+    - Approach used to solve the problem.
+      For more professional settings, these would be a good idea too:
+    - The program's requirements to operate; language used, peculiar compilation information or syntax, where
+      input is.
+    - Any features you weren't able to include as well as known bugs to report. If a feature you implemented
+      doesn't work properly, you should note that. <br>
+    Good documentation is also **NOT** useless comments such as: <br>
+    ```c
+    // variables
+    int hour = 3;
+    int minute = 43;
+    ```
+    Everyone who has taken programming I knows these are variables. Do not state the painfully obvious. <br>
+    One tip I also like to tell students is view your comments as your notebook. Take notes in your program. <br>
+    If you're using a function for the first time, write the syntax and a brief explanation of it. <br>
+    Example: <br>
+    ```c
+    /** SYNTAX: FILE * fopen(const char * fileName, const char * mode);
+    fileName -> name of the file to open, mode -> string specifying the access type (R/W/A) and format (TXT/BINARY) **/
+    int main() {
+      FILE * fileName;
+      if ((fileName = fopen("example.txt", "r")) == NULL) {
+        printf("ERROR: Failed to open the file.");
+        return 1;
+      }
+    ```
+    
 </ol>
