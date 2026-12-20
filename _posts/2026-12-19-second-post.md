@@ -48,7 +48,7 @@ Programming is communication between man and the machine. A programmer writes in
    <br> <br>
   
   <li><strong>The solution process is described step by step</strong></li>
-  Write the program one piece at a time. Break down one problem into many smaller, easier to digest problems.
+  Write the program one piece at a time. Break down one problem into many smaller, easier to digest problems. <br> <br>
 
   <li><strong>The algorithm is programmed and the program is tested</strong></li>
   <strong>Remember one important rule: KISS</strong>
@@ -75,10 +75,10 @@ Programming is communication between man and the machine. A programmer writes in
   <p>You should be writing your documentation as you write your program. "Writing good documentation is good writing."
   Think about who will be reading your documentation, what they need to know, and how you can teach that to them.
   Maybe that person is you. It is common for a programmer to neglect implementing proper documentation, come back 
-  to a project months later, and have to figure out what on earth they wrote and why.  
+  to a project months later, and have to figure out what on earth they wrote and why.
     
-   1. Write self-explanatory code.  
-   2. Don't document code except in the places that you cannot make it clear.  </p>
+ - Write self-explanatory code.
+ - Don't document code except in the places that you cannot make it clear.  </p>
 
   <strong>What is self-explanatory code?</strong>
   It means to write code knowing that someone else will have to read it. An example of someone who doesn't follow this
@@ -109,7 +109,7 @@ Programming is communication between man and the machine. A programmer writes in
   For more professional settings, these would be a good idea too:
   
   - The program's requirements to operate; language used, peculiar compilation information or syntax, where input is.
-  - Any features you weren't able to include as well as known bugs to report. If a feature you implemented doesn't work properly, you should note that. 
+  - Any features you weren't able to include as well as known bugs to report. If a feature you implemented doesn't work properly, you should note that. <br>
       
   Good documentation is also <strong>NOT</strong> useless comments such as:
     
@@ -118,6 +118,7 @@ Programming is communication between man and the machine. A programmer writes in
     int hour = 3;
     int minute = 43;
   ```  
+  
   <p>Everyone who has taken programming I knows these are variables. Do not state the painfully obvious.
   One tip I also like to tell students is view your comments as your notebook. Take notes in your program.
   If you're using a function for the first time, write the syntax and a brief explanation of it.
