@@ -49,7 +49,7 @@ Programming is communication between man and the machine. A programmer writes in
   Write the program one piece at a time. Break down one problem into many smaller, easier to digest problems.
 
   <li><strong>The algorithm is programmed and the program is tested</strong></li>
-  #### Remember one important rule: KISS
+  <strong>Remember one important rule: KISS</strong>
   This can be interpreted as "Keep it simple and stupid" or, my favorite, "Keep it simple, stupid!" DON'T jump into using complex methods right away! 
   Some students will think they need to write the program all at once. Don't do this! <br> <br>
   One important lesson I've learned from one of my favorite professors is: "Make sure it works first, then have fun with it." -- Hardcode everything 
@@ -68,13 +68,13 @@ Programming is communication between man and the machine. A programmer writes in
     error won't be on that exact line- if it's a fatal error (seg-fault, unhandled exception, etc) then that's still enough to figure out where you may have went
     astray in your code. That is the place where your program recognized something's wrong, and forcefully terminated itself. Start there, and work your way UP. <br> <br>
   
-  <li><strong>Document the Program</strong>/li>
-  You should be writing your documentation as you write your program. "Writing good documentation is good writing."
+  <li><strong>Document the Program</strong></li>
+  <p>You should be writing your documentation as you write your program. "Writing good documentation is good writing."
   Think about who will be reading your documentation, what they need to know, and how you can teach that to them.
   Maybe that person is you. It is common for a programmer to neglect implementing proper documentation, come back 
-  to a project months later, and have to figure out what on earth they wrote and why. <br>
-  1. Write self-explanatory code.
-  2. Don't document code except in the places that you cannot make it clear. <br>
+  to a project months later, and have to figure out what on earth they wrote and why.  
+   1. Write self-explanatory code.  
+   2. Don't document code except in the places that you cannot make it clear.  </p>
 
   <strong>What is self-explanatory code?</strong>
   It means to write code knowing that someone else will have to read it. An example of someone who doesn't follow this
@@ -94,7 +94,7 @@ Programming is communication between man and the machine. A programmer writes in
   
   Don't do that. <br>
   
-  Self-explanatory code is also choosing a solution that is straightforward, even if you can do
+  <p>Self-explanatory code is also choosing a solution that is straightforward, even if you can do
   something else that might be better. You will at times have to choose between readability and efficiency.
   AKA sacrificing small optimizations that obfuscate the code. <br>
     This documentation can be things like:
@@ -104,21 +104,21 @@ Programming is communication between man and the machine. A programmer writes in
     - The program's requirements to operate; language used, peculiar compilation information or syntax, where
       input is.
     - Any features you weren't able to include as well as known bugs to report. If a feature you implemented
-      doesn't work properly, you should note that. <br>
+      doesn't work properly, you should note that. </p>
     Good documentation is also <strong>NOT</strong> useless comments such as:
     
-    ```c
+  ```c
     // variables
     int hour = 3;
     int minute = 43;
-    ```  
-  Everyone who has taken programming I knows these are variables. Do not state the painfully obvious.
+  ```  
+  <p>Everyone who has taken programming I knows these are variables. Do not state the painfully obvious.
   One tip I also like to tell students is view your comments as your notebook. Take notes in your program.
   If you're using a function for the first time, write the syntax and a brief explanation of it.
-  Example:
+  Example: </p>
     
-    ```c
-    /** SYNTAX: FILE * fopen(const char * fileName, const char * mode);
+  ```c
+  /** SYNTAX: FILE * fopen(const char * fileName, const char * mode);
     * fileName -> name of the file to open, mode -> string specifying the access type (R/W/A) and format (TXT/BINARY) */
     int main() {
       FILE * fileName;
@@ -126,6 +126,6 @@ Programming is communication between man and the machine. A programmer writes in
         printf("ERROR: Failed to open the file.");
         return 1;
       }
-    ```
+   ```
     
 </ol>
