@@ -66,7 +66,7 @@ This was an important lesson I had learned from one of my favorite professors. W
 <br>
 <br>
 Another tip is to compile and run your code after every change. Be generous with print statements to simply see how data changes as it moves through the program. This will further strengthen your understanding in what exactly is happening while your program runs.
-<br>
+<br> <br>
 <li><strong>Test and Debug</strong></li>
 It's not as scary as you think! Some debugging tips:
 <br>
@@ -84,7 +84,7 @@ It's not as scary as you think! Some debugging tips:
 You should be writing your documentation (comment lines/blocks, notes) as you write your program.
 <br>
 <p style="text-indent: 2em;">"Writing good documentation is good writing."</p>
-<br>
+
 Think about who will be reading your documentation, what do they need to know about it, and how you can teach that to them. Maybe that person is you. It's common for a programmer to neglect implementing good documentation, come back to a project months later, and then have to figure out what they were doing and why. 
 <br>
 
@@ -123,6 +123,7 @@ Self-explanatory code is also choosing a solution that is straightforward, even 
 <br>
 
 <strong>Don't document code except in the places that you cannot make it clear</strong>
+<br>
 Many times I see students leave comments such as:
 
 <pre><code class="language-c">int hour = 3; 
