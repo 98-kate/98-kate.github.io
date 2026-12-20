@@ -29,7 +29,7 @@ Programming is communication between man and the machine. A programmer writes in
 
 <ol type="I">
   
-  **<li>Defining the Problem</li>**
+ <li><strong>Defining the Problem</strong></li>
   The problem (or goal of your assignment) must be thoroughly understood. If you do not even know what you're trying to achieve, then
   figuring out how to begin is pretty difficult. You should identify the things you DO know about the task:
   - Write a brief description of the problem the program will be written to solve. Do you understand the goal of the assignment?
@@ -37,7 +37,7 @@ Programming is communication between man and the machine. A programmer writes in
   - List the output that the program is expected to produce.
   The goal is to produce a summary that specifies the kind of input, processing, and output needed for our program.  <br> <br>
   
-  **<li>Planning the Solution</li>**
+  <li><strong>Planning the Solution</strong></li>
   Two ways to do this is to either illustrate a flowchart or write pseudocode (or both!) The point is to not overwhelm yourself
   with technical jargon and a language you may be new to, but to break down what is needed in more digestible, human-readable steps.
   <br>
@@ -45,10 +45,10 @@ Programming is communication between man and the machine. A programmer writes in
   <img src="/assets/img/flowchart.png" alt="Flowchart">
    <br> <br>
   
-  **<li>The solution process is described step by step</li>**
+  <li><strong>The solution process is described step by step</strong></li>
   Write the program one piece at a time. Break down one problem into many smaller, easier to digest problems.
 
-  **<li>The algorithm is programmed and the program is tested</li>**
+  <li><strong>The algorithm is programmed and the program is tested</strong></li>
   #### Remember one important rule: KISS
   This can be interpreted as "Keep it simple and stupid" or, my favorite, "Keep it simple, stupid!" DON'T jump into using complex methods right away! 
   Some students will think they need to write the program all at once. Don't do this! <br> <br>
@@ -68,7 +68,7 @@ Programming is communication between man and the machine. A programmer writes in
     error won't be on that exact line- if it's a fatal error (seg-fault, unhandled exception, etc) then that's still enough to figure out where you may have went
     astray in your code. That is the place where your program recognized something's wrong, and forcefully terminated itself. Start there, and work your way UP. <br> <br>
   
-  **<li>Document the Program</li>**
+  <li><strong>Document the Program</strong>/li>
   You should be writing your documentation as you write your program. "Writing good documentation is good writing."
   Think about who will be reading your documentation, what they need to know, and how you can teach that to them.
   Maybe that person is you. It is common for a programmer to neglect implementing proper documentation, come back 
@@ -76,18 +76,22 @@ Programming is communication between man and the machine. A programmer writes in
   1. Write self-explanatory code.
   2. Don't document code except in the places that you cannot make it clear. <br>
 
-  **What is self-explanatory code?**
+  <strong>What is self-explanatory code?</strong>
   It means to write code knowing that someone else will have to read it. An example of someone who doesn't follow this
-  rule is one who uses bad variable names such as: <br>
+  rule is one who uses bad variable names such as:
+
   ```c
-  int a = 2;=
+  int a = 2;
   ```
+  
   OR
+  
   ```c
   void b(y, x) {
       ..
   }
   ```
+  
   Don't do that. <br>
   
   Self-explanatory code is also choosing a solution that is straightforward, even if you can do
@@ -101,19 +105,21 @@ Programming is communication between man and the machine. A programmer writes in
       input is.
     - Any features you weren't able to include as well as known bugs to report. If a feature you implemented
       doesn't work properly, you should note that. <br>
-    Good documentation is also **NOT** useless comments such as: <br>
+    Good documentation is also <strong>NOT</strong> useless comments such as:
+    
     ```c
     // variables
     int hour = 3;
     int minute = 43;
-    ```
-    Everyone who has taken programming I knows these are variables. Do not state the painfully obvious. <br>
-    One tip I also like to tell students is view your comments as your notebook. Take notes in your program. <br>
-    If you're using a function for the first time, write the syntax and a brief explanation of it. <br>
-    Example: <br>
+    ```  
+  Everyone who has taken programming I knows these are variables. Do not state the painfully obvious.
+  One tip I also like to tell students is view your comments as your notebook. Take notes in your program.
+  If you're using a function for the first time, write the syntax and a brief explanation of it.
+  Example:
+    
     ```c
     /** SYNTAX: FILE * fopen(const char * fileName, const char * mode);
-    fileName -> name of the file to open, mode -> string specifying the access type (R/W/A) and format (TXT/BINARY) **/
+    * fileName -> name of the file to open, mode -> string specifying the access type (R/W/A) and format (TXT/BINARY) */
     int main() {
       FILE * fileName;
       if ((fileName = fopen("example.txt", "r")) == NULL) {
