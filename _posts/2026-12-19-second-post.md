@@ -120,7 +120,7 @@ An example of violating this rule is using bad variable names such as:
 Don't do this.
 <br>
 Self-explanatory code is also choosing a solution that is straightforward, even if you know there's another way to write it. You will sometimes have to choose between readability and efficiency to avoid implementing small optimizations that obfuscate the code.
-<br>
+<br> <br>
 
 <strong>Don't document code except in the places that you cannot make it clear</strong>
 <br>
