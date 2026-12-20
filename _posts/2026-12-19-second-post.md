@@ -32,9 +32,10 @@ Programming is communication between man and the machine. A programmer writes in
  <li><strong>Defining the Problem</strong></li>
   The problem (or goal of your assignment) must be thoroughly understood. If you do not even know what you're trying to achieve, then
   figuring out how to begin is pretty difficult. You should identify the things you DO know about the task:
-  - Write a brief description of the problem the program will be written to solve. Do you understand the goal of the assignment?
-  - List down all the input the program requires, any data provided. 
-  - List the output that the program is expected to produce.
+  <li>Write a brief description of the problem the program will be written to solve. Do you understand the goal of the assignment?</li>
+  <li>List down all the input the program requires, any data provided.</li>
+  <li>List the output that the program is expected to produce.</li>
+  </ul>
   The goal is to produce a summary that specifies the kind of input, processing, and output needed for our program.  <br> <br>
   
   <li><strong>Planning the Solution</strong></li>
