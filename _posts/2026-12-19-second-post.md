@@ -32,10 +32,11 @@ Programming is communication between man and the machine. A programmer writes in
  <li><strong>Defining the Problem</strong></li>
   The problem (or goal of your assignment) must be thoroughly understood. If you do not even know what you're trying to achieve, then
   figuring out how to begin is pretty difficult. You should identify the things you DO know about the task:
-  <li>Write a brief description of the problem the program will be written to solve. Do you understand the goal of the assignment?</li>
-  <li>List down all the input the program requires, any data provided.</li>
-  <li>List the output that the program is expected to produce.</li>
-  </ul>
+  
+  - Write a brief description of the problem the program will be written to solve. Do you understand the goal of the assignment?
+  - List down all the input the program requires, any data provided.
+  - List the output that the program is expected to produce.
+ 
   The goal is to produce a summary that specifies the kind of input, processing, and output needed for our program.  <br> <br>
   
   <li><strong>Planning the Solution</strong></li>
@@ -58,7 +59,8 @@ Programming is communication between man and the machine. A programmer writes in
   instruction. For every small change you do, save and compile your code to see how said changes impact the output of your program so you can begin 
   to understand how things work. <br> <br>
   Once it works, THEN go back and start asking yourself how you can improve the efficiency of your code. 
-  Again, as the engineers say: "Get it working first!" Computer scientists do not always listen to this advice. <br>
+  Again, as the engineers say: "Get it working first!" Computer scientists do not always listen to this advice.
+  
   - Referred to as "desk-checking": If you run it and discover several errors- don't panic! Just start from the beginning and mentally trace the logic
     of your code. Follow it step by step, saying everything out loud if it helps. Computers communicate in a literal manner. At the end of the day,
     everything is just 0 and 1/on-off/true-false/etc. Do not overthink it. The computer processes your instructions line-by-line. It cannot make assumptions,
@@ -74,6 +76,7 @@ Programming is communication between man and the machine. A programmer writes in
   Think about who will be reading your documentation, what they need to know, and how you can teach that to them.
   Maybe that person is you. It is common for a programmer to neglect implementing proper documentation, come back 
   to a project months later, and have to figure out what on earth they wrote and why.  
+    
    1. Write self-explanatory code.  
    2. Don't document code except in the places that you cannot make it clear.  </p>
 
@@ -95,18 +98,20 @@ Programming is communication between man and the machine. A programmer writes in
   
   Don't do that. <br>
   
-  <p>Self-explanatory code is also choosing a solution that is straightforward, even if you can do
+  Self-explanatory code is also choosing a solution that is straightforward, even if you can do
   something else that might be better. You will at times have to choose between readability and efficiency.
   AKA sacrificing small optimizations that obfuscate the code. <br>
-    This documentation can be things like:
-    - Description of the problem the program was written to solve.
-    - Approach used to solve the problem.
-      For more professional settings, these would be a good idea too:
-    - The program's requirements to operate; language used, peculiar compilation information or syntax, where
-      input is.
-    - Any features you weren't able to include as well as known bugs to report. If a feature you implemented
-      doesn't work properly, you should note that. </p>
-    Good documentation is also <strong>NOT</strong> useless comments such as:
+  This documentation can be things like:
+  
+  - Description of the problem the program was written to solve.
+  - Approach used to solve the problem.
+  
+  For more professional settings, these would be a good idea too:
+  
+  - The program's requirements to operate; language used, peculiar compilation information or syntax, where input is.
+  - Any features you weren't able to include as well as known bugs to report. If a feature you implemented doesn't work properly, you should note that. 
+      
+  Good documentation is also <strong>NOT</strong> useless comments such as:
     
   ```c
     // variables
