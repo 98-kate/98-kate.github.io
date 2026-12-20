@@ -58,11 +58,11 @@ Programming is communication between man and the machine. A programmer writes in
   in the beginning, even if you know there's a better way. This is best if you're new to a language so you can see how data changes throughout each 
   instruction. For every small change you do, save and compile your code to see how said changes impact the output of your program. <br> <br>
   Once it works, THEN go back and start asking yourself how you can improve the efficiency of your code.<br>
-  Again, as the engineers say: "Get it working first!" Computer scientists do not always listen to this advice. <br>
-
+  Again, as the engineers say: "Get it working first!" Computer scientists do not always listen to this advice.
+  <br>
   <strong>Some debugging tips:</strong>
   <ul>
-  <li>Referred to as "desk-checking": If you run it and discover several errors- don't panic! Just start from the beginning and mentally trace the logic
+  <li>Desk-checking: If you run it and discover several errors- don't panic! Just start from the beginning and mentally trace the logic
     of your code. Follow it step by step, saying everything out loud if it helps. Computers communicate in a literal manner. At the end of the day,
     everything is just 0 and 1/on-off/true-false/etc. Do not overthink it. The computer processes your instructions line-by-line. It cannot make assumptions,
     it cannot think ahead, it cannot read your mind. Sometimes this is difficult to grasp for students, so that's why I always tell people about KISS!
@@ -81,6 +81,7 @@ Programming is communication between man and the machine. A programmer writes in
  <li>Write self-explanatory code.</li>
  <li>Don't document code except in the places that you cannot make it clear.</li>
 </ul>
+<br>
   <strong>What is self-explanatory code?</strong>
   <br>
   It means to write code knowing that someone else will have to read it. An example of someone who doesn't follow this
@@ -101,26 +102,26 @@ Programming is communication between man and the machine. A programmer writes in
   something else that might be better. You will at times have to choose between readability and efficiency.
   AKA sacrificing small optimizations that obfuscate the code. <br>
   This documentation can be things like:
-  
-  - Description of the problem the program was written to solve.
-  - Approach used to solve the problem.
-  
-  For more professional settings, these would be a good idea too:
-  
-  - The program's requirements to operate; language used, peculiar compilation information or syntax, where input is.
-  - Any features you weren't able to include as well as known bugs to report. If a feature you implemented doesn't work properly, you should note that. <br>
-      
-  Good documentation is also <strong>NOT</strong> useless comments such as:
-    
+  <ul>
+  <li>Description of the problem the program was written to solve.</li>
+  <li>Approach used to solve the problem.</li>
+  <li>The program's requirements to operate; language used, peculiar compilation information or syntax, where input is.</li>
+  <li>Any features you weren't able to include as well as known bugs to report. If a feature you implemented doesn't work properly, you should note that.</li>
+  </ul>
+  <br>
+  The last two may be best for more professional settings, but it would still be good practice regardless.
+  <br>
+  Good documentation is also <strong>NOT</strong> useless comments such as:   
 <pre><code class="language-c">
     // variables
     int hour = 3;
     int minute = 43;
 </code></pre>
   
-  <p>Everyone who has taken programming I knows these are variables. Do not state the painfully obvious.
-  One tip I also like to tell students is view your comments as your notebook. Take notes in your program.
+  <p>Everyone who has taken Programming I knows these are variables. Do not state the painfully obvious.
+  One tip I also like to tell students who struggle to write good comments is view your comments as your notebook. Take notes in your program.
   If you're using a function for the first time, write the syntax and a brief explanation of it.
+  <br>
   Example: </p>
     
 <pre><code class="language-c">
