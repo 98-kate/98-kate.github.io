@@ -36,7 +36,7 @@ Programming is communication between man and the machine. A programmer writes in
   with technical jargon and a language you may be new to, but to break down what is needed in more digestible, human-readable steps.
   <br>
   Example: Find the sum of all the multiples of 3 or 5 below 1000.
-  ![Flowchart](/assets/img/flowchart.png)
+  <img src="/assets/img/flowchart.png" alt="Flowchart">
   
   <li>Third item</li>
 </ol>
