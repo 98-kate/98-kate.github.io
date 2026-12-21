@@ -146,3 +146,40 @@ int main() {
 }
 </code></pre>
 </ol>
+
+---
+
+## Example
+<br>
+I will be using a question from an old Systems final exam I obtained from another favorite professor! If you've taken Dr. Maynard, perhaps this question will be a trip down memory lane?
+
+<pre><code class="language-c">    Write a function with the prototype:
+    
+       int pd2open(char * prog, char * argv[], int * fdread, int * fdwrite);
+    
+    which will fork and exec the program with name, prog, and with the given 
+    argv array. Stdin and stdout of prog should be hooked to pipes with fdwrite 
+    being set to the write end of the stdin pipe and fdread being set to the read 
+    end of the stdout pipe. The function should return -1 on error and 0 otherwise. 
+</code></pre>
+
+<br>
+
+### Defining the problem
+
+<p>
+    
+It seems a bit difficult when the question given already seems so short, right? Although it lists what functions would be used, it doesn't explicitly name the method we're using which is bidirectional IPC. In C, a standard pipe channel is unidirectional, so you cannot use a single pipe for any two-way traffic. There are two ways to implement our bidirectional pipe:
+1. Using two unidirectional pipes. Because a pipe can only move in one direction, a two-way channel needs to be implemented using separate pipes.
+2. Using socketpair() to have a true bidirectional stream.
+<br>
+With this information, one could write:
+</p>
+<pre><code class="language-c"> /**
+    * This program will implement bidirectional Inter-Process Communication using
+    * two unidirectional pipes. The provided function prototype is:
+    * int pd2open(char * prog, char * argv[], int * fdread, int * fdwrite);       
+    * 
+    * Functionalities: fork and exec the program with name, prog, and with
+    *                  the given argv array.
+    *          Output: The function should return -1 on error, 0 otherwise.       **/ </code><pre>
