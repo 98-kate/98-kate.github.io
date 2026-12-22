@@ -33,6 +33,19 @@ header h1 {
   margin: 0 0 4px 0;
 }
 
+.bio-left {
+  flex: 1;
+  min-width: 0;
+}
+
+.bio-second {
+  display: block;
+  width: 180px;
+  max_width: 100%;
+  height: auto;
+  margin-top: 12px;
+}
+
 .bio-photo {
   width: 260px;
   max-width: 100%;
