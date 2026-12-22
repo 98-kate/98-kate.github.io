@@ -34,7 +34,8 @@ header h1 {
 }
 
 .bio-photo {
-  width: 170px;
+  width: 260px;
+  max-width: 100%;
   height: auto;
   flex-shrink: 0;
 }
