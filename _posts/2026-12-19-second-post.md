@@ -170,8 +170,10 @@ I will be using a question from an old Systems final exam I obtained from anothe
 <p>
     
 It seems a bit difficult when the question given already seems so short, right? Although it lists what functions would be used, it doesn't explicitly name the method we're using which is bidirectional IPC. In C, a standard pipe channel is unidirectional, so you cannot use a single pipe for any two-way traffic. There are two ways to implement our bidirectional pipe:
-1. Using two unidirectional pipes. Because a pipe can only move in one direction, a two-way channel needs to be implemented using separate pipes.
-2. Using socketpair() to have a true bidirectional stream.
+<ol> 
+<li>Using two unidirectional pipes. Because a pipe can only move in one direction, a two-way channel needs to be implemented using separate pipes.</li>
+<li>Using socketpair() to have a true bidirectional stream.</li>
+</ol>
 <br>
 With this information, one could write:
 </p>
