@@ -202,7 +202,7 @@ design any flowchart or pseudocode. Here are some notes I made:
 <ul><li>To redirect a file descriptor to another file descriptor, use dup2.</li></ul>
 <ul><li><code>int dup2 (int iFdFrom, int iFdTo)</code></li></ul>
     <ul><li>Redirects the file descriptor for iFdTo to point to the same file descriptor as iFdFrom. If the file descriptor entry for iFdTo was already open, 
-            it closes that entry, then copies the entry of iFdFrom to iFdTo. dup2 returns -1 if it fails.</li></ul></ul>
+            it closes that entry, then copies the entry of iFdFrom to iFdTo. dup2 returns -1 if it fails.</li></ul>
 <br>
 This helped me figure out all the pieces I needed to begin having an idea on what to do.
 </p>
