@@ -9,7 +9,7 @@ title: dir -1 | cat ./posts/*
     LinkedIn: <a href="https://www.linkedin.com/in/98-k8/">@98-k8</a><br>
     GitHub:   <a href="https://github.com/98-kate">@98-kate</a>
   </div>
-  <img src="/assets/img/1.png" alt="Portrait" class="bio-photo">
+  <img src="/assets/img/1.png" alt="Portrait" class="bio-photo" style="width: 480px; max-width: 100%; height: auto;">
 </div>
 
 ## $ whoami
