@@ -2,9 +2,9 @@ body {
   font-family: "Times New Roman", Times, Georgia, serif;
   background-color: #ffffff;
   color: #000000;
-  max-width: 850px;
+  max-width: 960px;
   margin: 40px auto;
-  padding: 0 20px;
+  padding: 0 24px;
   line-height: 1.4;
 }
 
@@ -20,6 +20,29 @@ header h1 {
 
 .subtitle {
   margin-top: 0;
+}
+
+.bio-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.bio-header h1 {
+  margin: 0 0 4px 0;
+}
+
+.bio-photo {
+  width: 170px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+@media (max-width: 720px) {
+  .bio-header {
+    flex-direction: column;
+  }
 }
 
 h2 {
