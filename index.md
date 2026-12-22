@@ -5,9 +5,9 @@ title: dir -1 | cat ./posts/*
 
 <div class="bio-header">
   <div>
-    <h2>links</h2>
-    LinkedIn: <a href="https://www.linkedin.com/in/98-k8/">@98-k8</a></p>
-    GitHub:   <a href="https://github.com/98-kate">@98-kate</a></p>
+    <h2>links</h2><br>
+    LinkedIn: <a href="https://www.linkedin.com/in/98-k8/">@98-k8</a><br>
+    GitHub:   <a href="https://github.com/98-kate">@98-kate</a>
   </div>
 </div>
 
