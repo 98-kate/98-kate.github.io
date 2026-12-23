@@ -4,7 +4,9 @@ title: "Where To Begin With Studying"
 date: 2026-12-19
 ---
 
-You cannot succeed in a course through memorization. The best way to learn is to ask yourself: "Why?"
+You cannot succeed in a course through memorization. The best way to learn is to ask yourself: "Why?"<br>
+
+Taking small steps are where real understanding begins, because every statement is a concept built out of simple links. All you have to do is trace them! <br>
 
 For example, you may remember that a byte represents 256 possible values, but do you know why? It's because a byte contains 8 bits. 2<sup>8</sup> = 256.
 
@@ -30,10 +32,10 @@ Here's a very simple analogy:
 
 Fetching individual bits one by one across separate address lookups just to assemble a byte is inefficient compared to just grabbing the whole 8-bit group in one step. Byte-addressing reduces the number of operations (and assembly instructions) needed to read or write to data. <br> <br>
 
-<u>Another very important thing to consider:</u> **Consistency** and **simplicity**
+<u>Another very important thing to consider:</u> **consistency** and **simplicity**
 
 1 byte is 8 bits. Notice something with all the different data types you learn? A word is 16-bits, a double word is 32-bits, and so on. They're all multiples of 8 bits! Imagine if the hardware needed custom datapaths and rules for every possible width? That would be a nightmare to build and program around.
 
 Keeping things byte-addressable saves us from weird fractional addresses or odd byte counts to keep track of. Struct fields, arrays, and stack frames line up nicely along power of 2 byte boundaries, which keeps the maths of everything straightforward.
 
-...And that is how you take one simple statement and connect it to a larger concept. It all seems like basic, boring math at first (to some), but everything is connected and builds on top of eachother. Knowing how we get from step 0.0005 to step 1 IS more important than you think!
+...And that is how you take one simple statement and connect it to a larger concept. It all seems like basic, boring math at first (to some), but everything is connected and builds on top of each other.<br><br>Knowing how we get from step 0.0005 to step 1 IS more important than you think!
