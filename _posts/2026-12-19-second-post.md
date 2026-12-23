@@ -4,8 +4,7 @@ title: "How to Approach an Assignment"
 date: 2026-12-19
 ---
 
-This semester I realized that many students are not taught how to approach a programming problem, which is why many may feel overwhelmed and rely on tools like AI. 
-This post will attempt to describe an approach to hopefully make the process feel more approachable for students.
+This semester I realized that many students are not taught how to approach a programming problem, which is why many may feel overwhelmed and rely on tools like AI. Hopefully this post will make the process feel more approachable for students.
 
 ## The Art of Programming
 In the age of Artificial Intelligence, it seems being a _good_ programmer is a lost art. Students seem to focus only on the results, and rarely think about 
