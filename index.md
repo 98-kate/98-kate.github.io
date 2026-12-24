@@ -21,3 +21,4 @@ I have personally tutored for Systems Programming since I've taken the course in
 ## posts
 - [Where To Begin With Studying](/2026/12/19/first-post.html)
 - [How to Approach an Assignment](/2026/12/19/second-post.html)
+- [Artificial Intelligence in Education](/2026/12/24/third-post.html)
