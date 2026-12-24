@@ -10,8 +10,6 @@ and what behavior I have personally experienced from my peers as a classmate, a 
 
 ---
 
-## Artificial Intelligence in Education
-
 ---
 
 <ol type="I">
